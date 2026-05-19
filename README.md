@@ -1,16 +1,42 @@
-# React + Vite
+# Andrei Axin — Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio site, built to present my experience, skills, and projects as a QA Automation Engineer.
 
-Currently, two official plugins are available:
+🌐 **Live site:** [AxinAndrei.github.io/Portfolio_Website](https://AxinAndrei.github.io/Portfolio_Website)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## What's inside
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The site covers everything you'd want to know about my background:
 
-## Expanding the ESLint configuration
+- **About** — a short intro and some numbers from my time at Intel
+- **Skills** — technologies I work with, grouped by category
+- **Experience** — my role as Software Validation Engineer at Intel Corporation
+- **Projects** — QA Automation Framework and 3D Chess Multiplayer Game
+- **Education & Certifications** — degree and Intel certs
+- **Contact** — email, LinkedIn, GitHub, and phone
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Built with
+
+- [React](https://react.dev/) + [Vite](https://vite.dev/)
+- Plain CSS (no UI library)
+- Custom hooks for scroll animations, active nav tracking, and typewriter effect
+- Deployed via GitHub Pages
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Then open [localhost:5173](http://localhost:5173).
+
+## Deploy
+
+```bash
+npm run deploy
+```
+
+This builds the project and publishes it to the `gh-pages` branch automatically.
